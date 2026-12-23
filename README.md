@@ -1,2 +1,1 @@
-# nayaf-golden-journey
-Interactive NAYAF sourcing homepage prototype
+# NAYAF prototype
